@@ -1,0 +1,90 @@
+{
+  "name": "Weather App",
+  "repoUrl": "https://github.com/Shanushajahan707/Weather-App-Frontend",
+  "backendRepoUrl": "https://github.com/Shanushajahan707/Weather-App-Backend",
+  "liveUrl": "https://weathertouch-shanushajahan707s-projects.vercel.app",
+  "tagline": "Search city weather and manage an account in a responsive Angular app.",
+  "description": "Weather App is an Angular single-page application for looking up current conditions by city. Its weather view presents temperature, humidity, wind speed, and condition-specific icons, while a login and registration flow gates the main app routes.\n\nThe frontend communicates with a separate Express/TypeScript API for authentication and weather lookups. The backend uses MongoDB for user data and OpenWeatherMap for weather information. A Vercel homepage is configured on the GitHub repository, but its availability could not be verified from this environment.",
+  "techStack": [
+    "Angular 17",
+    "TypeScript",
+    "RxJS",
+    "HTML",
+    "SCSS",
+    "Angular Router",
+    "Reactive Forms",
+    "Express REST API",
+    "MongoDB",
+    "Mongoose",
+    "OpenWeatherMap API",
+    "JSON Web Tokens"
+  ],
+  "category": "Weather application",
+  "currentStatus": "Implemented; configured deployment availability unverified",
+  "approach": "Angular single-page frontend with guarded routes, reactive login and registration forms, and API services for authentication and city weather. The companion Express backend separates routes, controllers, interactors, and repositories; MongoDB persists user data and OpenWeatherMap supplies weather conditions.",
+  "complexity": "Intermediate",
+  "accentColor": "#00FEBA",
+  "screenshots": [],
+  "screenshotsNote": "No screenshots or image assets are present in either repository. The configured Vercel URL could not be reached from this environment, so screenshots could not be captured.",
+  "keyMilestones": [
+    {
+      "date": "2024-08-06",
+      "title": "Initial frontend commit",
+      "details": "Initial implementation recorded in the frontend Git history."
+    },
+    {
+      "date": "2024-08-07",
+      "title": "Authentication and weather integration",
+      "details": "The commit history records the interceptor and a hosting-related API configuration update."
+    },
+    {
+      "date": "2025-02-15",
+      "title": "Responsive layout and deployment URL update",
+      "details": "A media query was added and the configured URL was changed."
+    }
+  ],
+  "metrics": {
+    "appRouteDefinitions": 4,
+    "components": 4,
+    "services": 2,
+    "backendOperationsUsed": [
+      "Login",
+      "Registration",
+      "City weather lookup"
+    ],
+    "recordedCommits": 6
+  },
+  "commitTimeline": [
+    {
+      "date": "2024-08-06T02:47:00Z",
+      "hash": "fcdbbef",
+      "message": "initial commit"
+    },
+    {
+      "date": "2024-08-07T10:16:56Z",
+      "hash": "14a210a",
+      "message": "some changes in the component"
+    },
+    {
+      "date": "2024-08-07T10:38:27Z",
+      "hash": "f797cca",
+      "message": "after hosting"
+    },
+    {
+      "date": "2024-08-07T11:52:20Z",
+      "hash": "2062cde",
+      "message": "interceptor done"
+    },
+    {
+      "date": "2025-02-15T04:28:26Z",
+      "hash": "f40a981",
+      "message": "add media query"
+    },
+    {
+      "date": "2025-02-15T04:29:04Z",
+      "hash": "7eddd63",
+      "message": "url changed"
+    }
+  ],
+  "firstCreated": "2024-08-07T10:15:21Z"
+}
